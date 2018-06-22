@@ -27,3 +27,6 @@ Product Hunt
 Indie Hackers
 
 HN
+
+### Terraform
+Consider using Terraform to become cloud agnostic to avoid problems if Google dies / turns off the service / whatever: https://www.terraform.io/intro/getting-started/install.html
