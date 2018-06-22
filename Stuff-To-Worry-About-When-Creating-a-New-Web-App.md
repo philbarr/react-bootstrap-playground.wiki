@@ -18,3 +18,9 @@ Need to make sure I add server analytics, hopefully with some push notifications
 
 ### Logging
 Where does logging go if it's in the cloud?!
+
+### Marketing
+Cold email industry leaders (?!)
+Product Hunt
+Indie Hackers
+HN
