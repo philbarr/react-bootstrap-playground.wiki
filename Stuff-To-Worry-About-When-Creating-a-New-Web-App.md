@@ -21,6 +21,9 @@ Where does logging go if it's in the cloud?!
 
 ### Marketing
 Cold email industry leaders (?!)
+
 Product Hunt
+
 Indie Hackers
+
 HN
