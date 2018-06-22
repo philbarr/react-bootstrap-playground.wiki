@@ -9,3 +9,9 @@ Buy from favourite registrar, use gcloud to configure.
 
 ### CSS framework
 Obviously bootstrap in this case. But could be something else - need to investigate SASS / LESS.
+
+### Analytics
+Once the website has it's own domain, set up google analytics. See https://www.npmjs.com/package/react-ga
+
+### Logging
+Where does logging go if it's in the cloud?!
