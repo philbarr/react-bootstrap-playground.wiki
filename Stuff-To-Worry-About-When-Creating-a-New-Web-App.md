@@ -13,5 +13,8 @@ Obviously bootstrap in this case. But could be something else - need to investig
 ### Analytics
 Once the website has it's own domain, set up google analytics. See https://www.npmjs.com/package/react-ga
 
+### Server Analytics
+Need to make sure I add server analytics, hopefully with some push notifications for when things are going slow / badly.
+
 ### Logging
 Where does logging go if it's in the cloud?!
